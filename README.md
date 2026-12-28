@@ -144,7 +144,7 @@ docker build -t jupyterhub-dask:custom .
 
 ### Using a Different Base Image
 
-The Dockerfile uses `quay.io/jupyter/scipy-notebook:2026-08-17`. You can change this to:
+The Dockerfile uses `quay.io/jupyter/scipy-notebook:2026-12-27`. You can change this to:
 
 - `jupyter/minimal-notebook` - Minimal Jupyter installation
 - `jupyter/datascience-notebook` - Includes R and Julia
